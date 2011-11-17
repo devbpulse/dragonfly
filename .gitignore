@@ -14,3 +14,5 @@ Gemfile.lock
 .s3_spec.yml
 ***.rbc
 spec/support/tmp.rb
+config.bat
+node_modules
