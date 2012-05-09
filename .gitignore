@@ -6,3 +6,5 @@ doc
 Gemfile.lock
 .s3_spec.yml
 ***.rbc
+config.bat
+node_modules
