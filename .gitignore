@@ -8,3 +8,5 @@ Gemfile.lock
 ***.rbc
 dragonfly.log
 _site
+config.bat
+node_modules
