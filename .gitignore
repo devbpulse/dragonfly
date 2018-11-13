@@ -7,3 +7,5 @@ Gemfile.lock
 .DS_Store
 _site
 dragonfly.log
+config.bat
+node_modules
